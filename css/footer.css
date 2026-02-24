@@ -1,0 +1,13 @@
+@import url('color-pallete.css');
+
+footer {
+  background-color: var(--main-color);
+
+  p.copyright {
+    border-top: 2px solid var(--contrast-color);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 20px;
+    font-weight: bold;
+  }
+}

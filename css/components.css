@@ -1,0 +1,52 @@
+button.add-to-cart-button {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid var(--contrast-color);
+  background-color: var(--main-color);
+  color: var(--contrast-color);
+  font-weight: bold;
+
+  &:hover {
+    cursor: pointer;
+    background-color: var(--contrast-color);
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+  }
+}
+
+div.item-quantity {
+  margin: 15px 0;
+
+  button {
+    width: 25px;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid var(--contrast-color);
+    background-color: var(--quantity-button-color);
+    color: var(--contrast-color);
+
+    &:hover {
+      cursor: pointer;
+      border: 1px solid var(--quantity-button-border-hover-color);
+      background-color: var(--quantity-button-hover-color);
+      color: var(--contrast-color);
+    }
+  }
+
+  input {
+    text-align: center;
+    width: 50px;
+    height: 30px;
+    border: 1px solid var(--contrast-color);
+    border-radius: 5px;
+    margin: 0 5px;
+
+    &:focus {
+      background-color: var(--main-color);
+    }
+    &::-webkit-inner-spin-button {
+      appearance: none;
+    } /* Código utilizado para retirar as setinhas do input number */
+  }
+}

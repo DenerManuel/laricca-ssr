@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/home-screen.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Seja Bem-Vindo ao Laricca</h1>
+
+      <section class="sugestoes-pratos">
+        <h2 class="sugestoes">Sugestões de Pratos</h2>
+
+        <div class="sugestoes-container">
+          <div class="item">
+            <img src="../img/dishes/linguica-assada.jpg" alt="Linguiça Assada" />
+            <p><span>Linguiça Assada</span><span>R$ 49,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Linguiça Assada')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Linguiça Assada')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Linguiça Assada')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/dishes/toletinho-de-carne.jpg" alt="Toletinho de Carne" />
+            <p><span>Toletinho de carne</span><span>R$ 69,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Toletinho de carne')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Toletinho de carne')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Suco de Laranja')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/dishes/bolinho-de-arroz.jpg" alt="Bolinho de Arroz" />
+            <p><span>Bolinho de arroz</span><span>R$ 34,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Bolinho de arroz')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Bolinho de arroz')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Smoothie Vermelho')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="sugestoes-drinks">
+        <h2 class="sugestoes">Sugestões de Bebidas</h2>
+
+        <div class="sugestoes-container">
+          <div class="item">
+            <img src="../img/drinks/rainbow-mocktail.jpg" alt="Rainbow Mocktail" />
+            <p><span>Rainbow Mocktail</span><span>R$ 24,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Rainbow Mocktail')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Rainbow Mocktail')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Rainbow Mocktail')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/drinks/suco-de-laranja.jpg" alt="Suco de Laranja" />
+            <p><span>Suco de Laranja</span><span>R$ 9,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Suco de Laranja')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Suco de Laranja')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Suco de Laranja')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/drinks/smoothie-melancia.jpg" alt="Smoothie Vermelho" />
+            <p><span>Smoothie de Melancia</span><span>R$ 22,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Smoothie Vermelho')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Smoothie Vermelho')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Smoothie Vermelho')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="sugestoes-petiscos">
+        <h2 class="sugestoes">Sugestões de Petiscos</h2>
+
+        <div class="sugestoes-container">
+          <div class="item">
+            <img src="../img/snacks/bolinho-de-mandioca.webp" alt="Bolinho de mandioca" />
+            <p><span>Bolinho de mandioca</span><span>R$ 34,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Bolinho de mandioca')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Bolinho de mandioca')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Rainbow Mocktail')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/snacks/batata-frita.webp" alt="Batata Frita" />
+            <p><span>Batata Frita</span><span>R$ 29,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Batata Frita')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Batata Frita')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Suco de Laranja')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/snacks/frango-frito.webp" alt="Frango Frito" />
+            <p><span>Frango Frito</span><span>R$ 44,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Frango Frito')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Frango Frito')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Smoothie Vermelho')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="sugestoes-sobremesas">
+        <h2 class="sugestoes">Sugestões de Sobremesas</h2>
+
+        <div class="sugestoes-container">
+          <div class="item">
+            <img src="../img/desserts/xicara-de-sorvete.jpg" alt="Xícara de Sorvete" />
+            <p><span>Xícara de Sorvete</span><span>R$ 15,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Xícara de Sorvete')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Xícara de Sorvete')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Rainbow Mocktail')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/desserts/bolinho-de-chocolate.jpg" alt="Bolinho de Chocolate" />
+            <p><span>Bolinho de Chocolate</span><span>R$ 18,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Bolinho de Chocolate')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Bolinho de Chocolate')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Suco de Laranja')">
+              Carrinho
+            </button>
+          </div>
+          <div class="item">
+            <img src="../img/desserts/fatia-de-bolo.jpg" alt="Bolo Fatiado" />
+            <p><span>Bolo Fatiado</span><span>R$ 16,90</span></p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Bolo Fatiado')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Bolo Fatiado')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Smoothie Vermelho')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/menu-page.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Menu de Bebidas</h1>
+
+      <section class="container-item">
+        <!-- Rainbow Mocktail -->
+        <div class="item">
+          <h2 class="sugestoes">Rainbow Mocktail</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/rainbow-mocktail.jpg" alt="Rainbow Mocktail" />
+            <p class="item-price">R$24,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('rainbow_mocktail')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('rainbow_mocktail')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('rainbow_mocktail')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Smoothie de Melancia  -->
+        <div class="item">
+          <h2 class="sugestoes">Smoothie de Melancia</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/smoothie-melancia.jpg" alt="Smoothie de Melancia" />
+            <p class="item-price">R$22,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('smoothie_de_melancia')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('smoothie_de_melancia')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('smoothie_de_melancia')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Summer Drink -->
+        <div class="item">
+          <h2 class="sugestoes">Summer Drink</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/summer-drink.jpg" alt="Summer Drink" />
+            <p class="item-price">R$23,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('summer_drink')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('summer_drink')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('summer_drink')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Suco de Laranja -->
+        <div class="item">
+          <h2 class="sugestoes">Suco de Laranja</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/suco-de-laranja.jpg" alt="Suco de Laranja" />
+            <p class="item-price">R$9,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('suco_de_laranja')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('suco_de_laranja')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('suco_de_laranja')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Água -->
+        <div class="item">
+          <h2 class="sugestoes">Água</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/agua.jpg" alt="Água" />
+            <p class="item-price">R$6,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('agua')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('agua')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('agua')">Carrinho</button>
+          </div>
+        </div>
+        <!-- Chocolate Quente -->
+        <div class="item">
+          <h2 class="sugestoes">Chocolate Quente</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/chocolate-quente.jpg" alt="Chocolate Quente" />
+            <p class="item-price">R$16,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('chocolate_quente')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('chocolate_quente')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('chocolate_quente')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Shake de Morango -->
+        <div class="item">
+          <h2 class="sugestoes">Shake de Morango</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/shake-morango.jpg" alt="Shake de Morango" />
+            <p class="item-price">R$19,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('shake_morango')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('shake_morango')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('shake_morango')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Cappuccino -->
+        <div class="item">
+          <h2 class="sugestoes">Cappuccino</h2>
+
+          <div class="item-information">
+            <img src="../img/drinks/cappuccino.jpg" alt="Cappuccino" />
+            <p class="item-price">R$14,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('cappuccino')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('cappuccino')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('cappuccino')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>

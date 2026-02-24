@@ -1,0 +1,48 @@
+@import url('color-pallete.css');
+
+main {
+  padding-top: 90px;
+  h1 {
+    margin: 15px 0 0 0;
+    padding-bottom: 15px;
+    text-align: center;
+    font-size: 50px;
+  }
+
+  section.container-item > div.item {
+    margin-bottom: 20px;
+
+    h2 {
+      width: 96%;
+      height: 50px;
+      margin: 0 auto 25px auto;
+      color: var(--white-color);
+      background-color: var(--contrast-color);
+      border: 3px solid var(--main-color);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    div.item-information {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 15px 20px;
+
+      img {
+        padding: 4px;
+        background-color: var(--contrast-color);
+        width: 451px;
+        height: 311px;
+        border: 3px solid var(--main-color);
+        border-radius: 20px;
+      }
+
+      p.item-price {
+        font-size: 30px;
+        font-weight: bold;
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+@import url('color-pallete.css');
+
+main {
+  padding-top: 90px;
+  h1 {
+    margin: 15px 0;
+    text-align: center;
+    font-size: 50px;
+  }
+
+  table.shopping-cart {
+    width: 50%;
+    height: auto;
+    margin: 0 auto 15px auto;
+    border-collapse: collapse;
+
+    thead {
+      th {
+        padding: 10px;
+        text-align: start;
+        border-bottom: 1px solid var(--contrast-color);
+
+        &#quantidade {
+          text-align: center;
+        }
+      }
+    }
+
+    tbody {
+      td {
+        padding: 10px 5px;
+
+        &.item {
+          div.item-container {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+
+            img {
+              width: 100px;
+              height: 65px;
+              margin-right: 10px;
+              border: 1px solid var(--main-color);
+              border-radius: 5px;
+              padding: 1px;
+              background-color: var(--contrast-color);
+            }
+          }
+        }
+
+        &.preco {
+          padding: 0 10px;
+        }
+
+        &.quantidade {
+          div.quantidade-container {
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            margin-right: 10px;
+
+            input.quantidade-item {
+              border: 1px solid var(--contrast-color);
+              border-radius: 5px;
+              width: 50px;
+              height: 30px;
+              margin: 0 5px;
+              text-align: center;
+
+              &::-webkit-inner-spin-button {
+                appearance: none;
+              } /* Código utilizado para retirar as setinhas do input number */
+            }
+            button {
+              &.adicionar-item,
+              &.diminuir-item {
+                border: 1px solid var(--contrast-color);
+                border-radius: 5px;
+                width: 25px;
+                height: 25px;
+                background-color: #e0e0e0;
+
+                &:hover {
+                  cursor: pointer;
+                  background-color: #888;
+                }
+              }
+              &.remover-item {
+                height: 40px;
+                padding: 5px;
+                margin-left: 20px;
+                border: 1px solid var(--red-alert-color);
+                border-radius: 5px;
+                background-color: var(--red-alert-color);
+                color: #ffffff;
+
+                &:hover {
+                  cursor: pointer;
+                  border: 1px solid var(--red-alert-color);
+                  background-color: #fff5e4;
+                  color: var(--red-alert-color);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    tfoot {
+      tr.total {
+        td {
+          padding: 5px 20px 5px 5px;
+          border-top: 1px solid var(--contrast-color);
+          text-align: end;
+
+          span.strong {
+            font-weight: bold;
+            margin-right: 10px;
+          }
+        }
+      }
+    }
+  }
+
+  button.finalizar-compra {
+    display: block;
+    width: 175px;
+    height: 50px;
+    color: var(--contrast-color);
+    background-color: var(--main-color);
+    border: 1px solid var(--contrast-color);
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 auto 20px auto;
+    padding: 5px;
+
+    &:hover {
+      cursor: pointer;
+      background-color: var(--contrast-color);
+      color: var(--main-color);
+      border-color: var(--main-color);
+    }
+  }
+}

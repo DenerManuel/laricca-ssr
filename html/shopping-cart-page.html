@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/shopping-cart.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Carrinho</h1>
+
+      <table class="shopping-cart">
+        <thead>
+          <tr>
+            <th id="item">ITEM</th>
+            <th id="preco">PREÇO</th>
+            <th id="quantidade">QUANTIDADE</th>
+          </tr>
+        </thead>
+        <tbody id="container-produto">
+          <!-- Toletinho de Carne -->
+          <tr class="valores">
+            <td class="item">
+              <div class="item-container">
+                <img src="../img/dishes/toletinho-de-carne.jpg" alt="Toletinho de Carne" />
+                <span>Toletinho de Carne</span>
+              </div>
+            </td>
+            <td class="preco">R$ 69,90</td>
+            <td class="quantidade">
+              <div class="quantidade-container">
+                <button class="diminuir-item">-</button>
+                <input type="number" class="quantidade-item" value="1" />
+                <button class="adicionar-item">+</button>
+                <button class="remover-item">Remover</button>
+              </div>
+            </td>
+          </tr>
+          <!-- Chocolate Quente -->
+          <tr class="valores">
+            <td class="item">
+              <div class="item-container">
+                <img src="../img/drinks/chocolate-quente.jpg" alt="Chocolate Quente" />
+                <span>Chocolate Quente</span>
+              </div>
+            </td>
+            <td class="preco">R$ 16,90</td>
+            <td class="quantidade">
+              <div class="quantidade-container">
+                <button class="diminuir-item">-</button>
+                <input type="number" class="quantidade-item" value="1" />
+                <button class="adicionar-item">+</button>
+                <button class="remover-item">Remover</button>
+              </div>
+            </td>
+          </tr>
+          <!-- Mandioca Frita -->
+          <tr class="valores">
+            <td class="item">
+              <div class="item-container">
+                <img src="../img/snacks/mandioca-frita.webp" alt="Mandioca Frita" />
+                <span>Mandioca Frita</span>
+              </div>
+            </td>
+            <td class="preco">R$ 29,90</td>
+            <td class="quantidade">
+              <div class="quantidade-container">
+                <button class="diminuir-item">-</button>
+                <input type="number" class="quantidade-item" value="1" />
+                <button class="adicionar-item">+</button>
+                <button class="remover-item">Remover</button>
+              </div>
+            </td>
+          </tr>
+          <!-- Fatia de Bolo -->
+          <tr class="valores">
+            <td class="item">
+              <div class="item-container">
+                <img src="../img/desserts/fatia-de-bolo.jpg" alt="Fatia de Bolo" />
+                <span>Fatia de Bolo</span>
+              </div>
+            </td>
+            <td class="preco">R$ 16,90</td>
+            <td class="quantidade">
+              <div class="quantidade-container">
+                <button class="diminuir-item">-</button>
+                <input type="number" class="quantidade-item" value="1" />
+                <button class="adicionar-item">+</button>
+                <button class="remover-item">Remover</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr class="total">
+            <td colspan="3"><span class="strong">Total</span><span>R$133,60</span></td>
+          </tr>
+        </tfoot>
+      </table>
+      <button class="finalizar-compra">FINALIZAR COMPRA</button>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>

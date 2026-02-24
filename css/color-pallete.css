@@ -1,0 +1,12 @@
+:root {
+  --background-color: #fff5e4;
+  --header-background-color: #fcecd7;
+  --main-color: #c9982a;
+  --contrast-color: #1a1a1a;
+  --support-color: #8b5e3c;
+  --white-color: #ffffff;
+  --quantity-button-color: #e0e0e0;
+  --quantity-button-hover-color: #888;
+  --quantity-button-border-hover-color: #2c2c2c;
+  --red-alert-color: #c0392b;
+}

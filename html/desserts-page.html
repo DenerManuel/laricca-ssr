@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/menu-page.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Menu de Sobremesas</h1>
+
+      <section class="container-item">
+        <!-- Bolo de Cenoura -->
+        <div class="item">
+          <h2 class="sugestoes">Bolo de Cenoura</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/bolo-de-cenoura.jpg" alt="Bolo de Cenoura" />
+            <p class="item-price">R$17,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bolo_de_cenoura')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bolo_de_cenoura')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bolo_de_cenoura')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Fatia de Torta Doce -->
+        <div class="item">
+          <h2 class="sugestoes">Fatia de Torta Doce</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/fatia-de-torta-doce.jpg" alt="Fatia de Torta Doce" />
+            <p class="item-price">R$21,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('fatia_de_torta_doce')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('fatia_de_torta_doce')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('fatia_de_torta_doce')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Bolinho de Chocolate -->
+        <div class="item">
+          <h2 class="sugestoes">Bolinho de Chocolate</h2>
+
+          <div class="item-information">
+            <img
+              src="../img/desserts/bolinho-de-chocolate.jpg"
+              alt="Bolinho de Chocolate"
+            />
+            <p class="item-price">R$18,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bolinho_de_chocolate')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bolinho_de_chocolate')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bolinho_de_chocolate')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Sorvete com Calda de Chocolate -->
+        <div class="item">
+          <h2 class="sugestoes">Sorvete com Calda de Chocolate</h2>
+
+          <div class="item-information">
+            <img
+              src="../img/desserts/sorvete-com-calda-de-chocolate.jpg"
+              alt="Sorvete com Calda de Chocolate"
+            />
+            <p class="item-price">R$22,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('sorvete_com_calda_de_chocolate')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('sorvete_com_calda_de_chocolate')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('sorvete_com_calda_de_chocolate')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Pudim -->
+        <div class="item">
+          <h2 class="sugestoes">Pudim</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/pudim.jpg" alt="Pudim" />
+            <p class="item-price">R$16,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('pudim')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('pudim')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('pudim')">Carrinho</button>
+          </div>
+        </div>
+        <!-- Ovo de Páscoa -->
+        <div class="item">
+          <h2 class="sugestoes">Ovo de Páscoa</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/ovo-de-pascoa.jpg" alt="Ovo de Páscoa" />
+            <p class="item-price">R$29,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('ovo_de_pascoa')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('ovo_de_pascoa')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('ovo_de_pascoa')">Carrinho</button>
+          </div>
+        </div>
+        <!-- Fatia de Bolo -->
+        <div class="item">
+          <h2 class="sugestoes">Fatia de Bolo</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/fatia-de-bolo.jpg" alt="Fatia de Bolo" />
+            <p class="item-price">R$16,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('fatia_de_bolo')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('fatia_de_bolo')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('fatia_de_bolo')">Carrinho</button>
+          </div>
+        </div>
+        <!-- Bolo de Queijo -->
+        <div class="item">
+          <h2 class="sugestoes">Bolo de Queijo</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/bolo-de-queijo.jpg" alt="Bolo de Queijo" />
+            <p class="item-price">R$23,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Bolo de Queijo')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Bolo de Queijo')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Bolo de Queijo')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Xícara de Sorvete -->
+        <div class="item">
+          <h2 class="sugestoes">Xícara de Sorvete</h2>
+
+          <div class="item-information">
+            <img src="../img/desserts/xicara-de-sorvete.jpg" alt="Xícara de Sorvete" />
+            <p class="item-price">R$15,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Xícara de Sorvete')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Xícara de Sorvete')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Xícara de Sorvete')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Cupcake de Chocolate -->
+        <div class="item">
+          <h2 class="sugestoes">Cupcake de Chocolate</h2>
+
+          <div class="item-information">
+            <img
+              src="../img/desserts/cupcake-de-chocolate.jpg"
+              alt="Cupcake de Chocolate"
+            />
+            <p class="item-price">R$18,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('Cupcake de Chocolate')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('Cupcake de Chocolate')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('Cupcake de Chocolate')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>

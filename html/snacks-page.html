@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/menu-page.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Menu de Petiscos</h1>
+
+      <section class="container-item">
+        <!-- Frango Frito -->
+        <div class="item">
+          <h2 class="sugestoes">Frango Frito</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/frango-frito.webp" alt="Frango Frito" />
+            <p class="item-price">R$54,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('frango_frito')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('frango_frito')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('frango_frito')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Batata Doce  -->
+        <div class="item">
+          <h2 class="sugestoes">Batata Doce</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/batata-doce.webp" alt="Batata Doce" />
+            <p class="item-price">R$34,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('batata_doce')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('batata_doce')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('batata_doce')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Bolinho de Mandioca -->
+        <div class="item">
+          <h2 class="sugestoes">Bolinho de Mandioca</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/bolinho-de-mandioca.webp" alt="Bolinho de Mandioca" />
+            <p class="item-price">R$36,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bolinho_de_mandioca')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bolinho_de_mandioca')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bolinho_de_mandioca')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Bolinho de Carne -->
+        <div class="item">
+          <h2 class="sugestoes">Bolinho de Carne</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/bolinho-de-carne.webp" alt="Bolinho de Carne" />
+            <p class="item-price">R$44,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bolinho_de_carne')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bolinho_de_carne')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bolinho_de_carne')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Batata Frita -->
+        <div class="item">
+          <h2 class="sugestoes">Batata Frita</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/batata-frita.webp" alt="Batata Frita" />
+            <p class="item-price">R$32,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('batata_frita')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('batata_frita')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('batata_frita')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Tulipa de Frango-Frito -->
+        <div class="item">
+          <h2 class="sugestoes">Tulipa de Frango-Frito</h2>
+
+          <div class="item-information">
+            <img
+              src="../img/snacks/tulipa-de-frango-frito.jpeg"
+              alt="Tulipa de Frango-Frito"
+            />
+            <p class="item-price">R$59,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('tulipa_de_frango_frito')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('tulipa_de_frango_frito')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('tulipa_de_frango_frito')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Mandioca Frita -->
+        <div class="item">
+          <h2 class="sugestoes">Mandioca Frita</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/mandioca-frita.webp" alt="Mandioca Frita" />
+            <p class="item-price">R$29,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('mandioca_frita')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('mandioca_frita')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('mandioca_frita')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- Isca de Peixe -->
+        <div class="item">
+          <h2 class="sugestoes">Isca de Peixe</h2>
+
+          <div class="item-information">
+            <img src="../img/snacks/iscas-de-peixe.jpeg" alt="Isca de Peixe" />
+            <p class="item-price">R$52,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('isca_de_peixe')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('isca_de_peixe')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('isca_de_peixe')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>

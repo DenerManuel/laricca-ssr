@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/menu-page.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <web-title></web-title>
+  </head>
+  <body>
+    <web-header></web-header>
+
+    <main class="main-container">
+      <h1>Menu de Pratos</h1>
+      <section class="container-item">
+        <!-- LINGUIÇA ASSADA -->
+        <div class="item">
+          <h2 class="sugestoes">Linguiça Assada</h2>
+          <div class="item-information">
+            <img src="../img/dishes/linguica-assada.jpg" alt="Linguiça Assada" />
+            <p class="item-price">R$49,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('linguica_assada')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('linguica_assada')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('linguica_assada')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- TOLETINHO DE CARNE -->
+        <div class="item">
+          <h2 class="sugestoes">Toletinho de carne</h2>
+          <div class="item-information">
+            <img src="../img/dishes/toletinho-de-carne.jpg" alt="Toletinho de carne" />
+            <p class="item-price">R$69,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('toletinho_de_carne')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('toletinho_de_carne')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('toletinho_de_carne')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- CARÁ TILÁPIA FRITA -->
+        <div class="item">
+          <h2 class="sugestoes">Cará Tilápia Frita</h2>
+          <div class="item-information">
+            <img src="../img/dishes/cara-tilapia-frita.jpg" alt="Cará Tilápia frita" />
+            <p class="item-price">R$44,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('cara_tilapia_frita')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('cara_tilapia_frita')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('cara_tilapia_frita')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- BOLINHO DE ARROZ -->
+        <div class="item">
+          <h2 class="sugestoes">Bolinho de arroz</h2>
+          <div class="item-information">
+            <img src="../img/dishes/bolinho-de-arroz.jpg" alt="Bolinho de arroz" />
+            <p class="item-price">R$34,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bolinho_de_arroz')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bolinho_de_arroz')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bolinho_de_arroz')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- ISCA DE CARNE -->
+        <div class="item">
+          <h2 class="sugestoes">Isca de carne</h2>
+          <div class="item-information">
+            <img src="../img/dishes/isca-de-carne.jpg" alt="Isca de carne" />
+            <p class="item-price">R$79,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('isca_de_carne')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('isca_de_carne')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('isca_de_carne')">Carrinho</button>
+          </div>
+        </div>
+        <!-- CAMARÃO COZIDO -->
+        <div class="item">
+          <h2 class="sugestoes">Camarão cozido</h2>
+          <div class="item-information">
+            <img src="../img/dishes/camarao-cozido.jpg" alt="Camarão cozido" />
+            <p class="item-price">R$89,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('camarao_cozido')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('camarao_cozido')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('camarao_cozido')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- FILE MAL PASSADO -->
+        <div class="item">
+          <h2 class="sugestoes">Filé Mal Passado</h2>
+          <div class="item-information">
+            <img src="../img/dishes/file-mal-passado.jpg" alt="Filé Mal Passado" />
+            <p class="item-price">R$94,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('file_mal_passado')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('file_mal_passado')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('file_mal_passado')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+        <!-- BISTECA SUÍNA FRITA -->
+        <div class="item">
+          <h2 class="sugestoes">Bisteca Suína Frita</h2>
+          <div class="item-information">
+            <img src="../img/dishes/bisteca-frita.jpg" alt="Bisteca Suína Frita" />
+            <p class="item-price">R$59,90</p>
+            <div class="item-quantity">
+              <button onclick="diminuirQtd('bisteca_suina_frita')">-</button>
+              <input type="number" placeholder="0" />
+              <button onclick="aumentarQtd('bisteca_suina_frita')">+</button>
+            </div>
+            <button class="add-to-cart-button" onclick="carrinho('bisteca_suina_frita')">
+              Carrinho
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <web-footer></web-footer>
+
+    <a id="top" href="#">
+      <img src="../img/top.png" alt="Voltar ao Topo" />
+    </a>
+
+    <script type="module" src="../components/title.js"></script>
+    <script type="module" src="../components/header.js"></script>
+    <script type="module" src="../components/footer.js"></script>
+  </body>
+</html>
